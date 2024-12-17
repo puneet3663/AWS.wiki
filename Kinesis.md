@@ -1,6 +1,6 @@
 Top 10 apache flink SQLs.. dont miss to see this again and again
 
-aws.amazon.com/blogs/big-data/top-10-flink-sql-queries-to-try-in-amazon-kinesis-data-analytics-studio/
+https://aws.amazon.com/blogs/big-data/top-10-flink-sql-queries-to-try-in-amazon-kinesis-data-analytics-studio/
 
 ---
 
