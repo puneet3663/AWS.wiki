@@ -30,3 +30,17 @@ Apply to database:-
 
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/9d0cf0a3-cad7-433f-973d-69eb430934c3" />
 
+**Teradata to Redshift**
+
+<img width="958" alt="image" src="https://github.com/user-attachments/assets/fe97e9ec-8fb3-4372-9ab0-edb7529a5df6" />
+
+<img width="953" alt="image" src="https://github.com/user-attachments/assets/e17fb2a2-2ecd-4253-b99b-5394d5964163" />
+
+Once you convert a schema, you can see the **assessment report**
+
+<img width="908" alt="image" src="https://github.com/user-attachments/assets/68d99d3c-4f92-4290-81e9-b3826921e0d7" />
+
+To understand more, see which table is easy to convert, which has complex conversion
+
+<img width="916" alt="image" src="https://github.com/user-attachments/assets/7782cca7-aa60-42cd-9042-e901e02ede97" />
+
