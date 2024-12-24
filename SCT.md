@@ -16,6 +16,28 @@ create report od source schema
 
 <img width="893" alt="image" src="https://github.com/user-attachments/assets/c835a6f1-3d80-47b6-9312-6e8896233627" />
 
+while converting from teradata to redshift, some errors(warnings) are shown:-
+
+<img width="627" alt="image" src="https://github.com/user-attachments/assets/9da3ee46-86ec-4ca0-bb33-fae14e52450d" />
+
+<img width="629" alt="image" src="https://github.com/user-attachments/assets/58a5ba01-6f4c-4b03-acab-1f2b4f95d6aa" />
+
+macro is converted to stored procedures:-
+
+<img width="622" alt="image" src="https://github.com/user-attachments/assets/20d957cd-62a8-49c5-b02f-0612e4dcbda9" />
+
+On the target, you need to apply to create the tables in actual
+
+<img width="274" alt="image" src="https://github.com/user-attachments/assets/15ea0ed5-57f3-4ab3-bce7-6e934d30131f" />
+
+
+see the status if table is created or not:-
+
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/2a7dbe03-bf6b-4530-8bf5-95f58248b56d" />
+
+Now tables are created but data is not loaded to the target.
+
+# **Steps to load to Redshift**
 Convert schema option:-
 
 <img width="523" alt="image" src="https://github.com/user-attachments/assets/e4260f27-7670-4730-8f12-faa4632ba3ae" />
