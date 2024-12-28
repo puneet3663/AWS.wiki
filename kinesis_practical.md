@@ -18,5 +18,5 @@ Kinesis data stream: Use Browse to find your TelemetricsStream
 S3 bucket: Use Browse to find your firehosedeliverybucket
 Buffer interval: 60 seconds
 
-_**AWS Managed Streaming for Apache Kafka + Python + Postgres**_
+_u_**AWS Managed Streaming for Apache Kafka + Python + Postgres**_
 https://www.youtube.com/watch?v=VRbbNmt07pQ
