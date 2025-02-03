@@ -15,4 +15,19 @@
 1) Use COPY Command Instead of INSERT: Load data in bulk from S3 using COPY instead of using multiple INSERT statements
 2) Use staging tables or temporary tables before merging into the main table.
 3) Ensure data is evenly distributed across nodes to avoid hotspots
-4) 
+4) Best data distribution technique
+
+---
+
+Data Distribution Methods
+
+1. EVEN Distribution
+* Data is distributed evenly across all slices in a round-robin fashion.
+* No consideration for column values.
+* Best for tables that don’t participate in joins or aggregations frequently.
+
+✅ When to Use:
+
+Small lookup tables.
+Tables with unpredictable query patterns.
+
