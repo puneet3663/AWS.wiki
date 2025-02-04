@@ -19,9 +19,9 @@
 
 ---
 
-Data Distribution Methods
+**Data Distribution Methods**
 
-1. EVEN Distribution
+**1. EVEN Distribution**
 * Data is distributed evenly across all slices in a round-robin fashion.
 * No consideration for column values.
 * Best for tables that don’t participate in joins or aggregations frequently.
@@ -31,3 +31,25 @@ Data Distribution Methods
 Small lookup tables.
 Tables with unpredictable query patterns.
 
+**2. KEY Distribution**
+Rows are distributed based on the values in a specific distribution key (DISTKEY) column.
+Rows with the same DISTKEY value are stored on the same slice.
+Helps optimize joins and aggregations by co-locating related data.
+✅ When to Use:
+
+When joining large tables on the same DISTKEY.
+When aggregating data on a specific key.
+🔴 Caution:
+
+Poor choice of DISTKEY (e.g., highly skewed values) can lead to uneven data distribution and performance issues.
+
+**3. ALL Distribution**
+The entire table is copied to every node.
+Eliminates data movement across nodes for joins but increases storage and write costs.
+✅ When to Use:
+
+Small dimension tables frequently joined with large fact tables.
+Lookup/reference tables.
+🔴 Caution:
+
+Not suitable for very large tables, as it increases storage and maintenance overhead.
