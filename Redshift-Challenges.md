@@ -1,6 +1,8 @@
 performance: 
 ---
 Poor distribution key or sort key choices<br>
+
+
 High Disk Space Usage (DiskFull Errors): 
 ---
 Too many unsorted or deleted rows. Large temporary tables consuming disk.
