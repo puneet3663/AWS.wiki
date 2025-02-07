@@ -5,12 +5,29 @@ Poor distribution key or sort key choices<br>
 
 High Disk Space Usage (DiskFull Errors): 
 ---
-Too many unsorted or deleted rows. Large temporary tables consuming disk.
-lock: serialization<br>
-Connection Issues & Timeouts: Poor Workload Management (WLM) configuration, high load<br>
+
+Too many unsorted or deleted rows. 
+---
+Large temporary tables consuming disk.
+
+
+lock: 
+---
+serialization<br>
+
+Connection Issues & Timeouts: 
+---
+Poor Workload Management (WLM) configuration, high load<br>
+
+
 Skewed Data Distribution <BR>
+---
+
 Duplicate Data Issues<BR>
+---
+
 Insufficient WLM Configuration <BR>
+---
 
 
 
