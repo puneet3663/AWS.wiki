@@ -10,8 +10,38 @@ ALTER TABLE old_table RENAME TO old_table_backup;
 
 ALTER TABLE new_table RENAME TO old_table;
 
+---
+A serialization error in Amazon Redshift typically occurs due to transaction conflicts, where multiple transactions try to update the same data simultaneously. This is common in high-concurrency workloads.
+
+**Solution:-**
+
+Use BEGIN; LOCK TABLE my_table IN EXCLUSIVE MODE;
+
+Long-Running Transactions Holding Locks
+A long-running transaction can hold locks on a table, causing other transactions to fail with serialization errors.
+Solution:
+
+Run SELECT * FROM STV_LOCKS; to check for locks.
+
+**Abort long-running transactions using**
+
+SELECT pg_terminate_backend(pid)
+FROM stv_recents
+WHERE pid = <process_id>;
+
+If two transactions are waiting on each other to release locks, Redshift may raise a serialization error.
+
+SELECT * FROM STV_BLOCKED_REQUESTS;
+---
+Retries in case of serialization error
+If your ETL jobs fail due to serialization errors, consider implementing retries
+
+<img width="380" alt="image" src="https://github.com/user-attachments/assets/c5940402-eb56-498d-9c39-e07061fd5d8b" />
+
+
 
 ---
+
 **Table Locks:** Redshift uses table-level locks for write operations. If multiple users try to insert at the same time, some queries may be blocked until the lock is released.
 
 **Deadlocks:** If multiple transactions are inserting data and depend on other transactions, deadlocks can occur.
