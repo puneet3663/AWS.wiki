@@ -3,6 +3,7 @@
 STV_LOCKS<br>
 stv_recents<br>
 STV_BLOCKED_REQUESTS<BR>
+STL_LOAD_ERRORS<BR>
 
 <img width="566" alt="image" src="https://github.com/user-attachments/assets/082902d2-877d-4042-9e47-23f872866fda" />
 
