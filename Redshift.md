@@ -148,3 +148,20 @@ Sort keys determine the order in which data is stored within a table. There are 
 **Compound sort keys:** Order data by the first key, then by the second, and so on.
 
 Interleaved sort keys: Spread the sorting evenly across all keys. Proper use of sort keys can reduce query times by improving the efficiency of data scans.
+
+Redshift compression types:-
+---
+Redshift uses compression to reduce storage costs and improve I/O performance. Different encoding types include:
+LZO: General-purpose compression.
+RUNLENGTH: Best for columns with repeated values.
+BYTEDICT: Best for columns with a small number of unique values.
+DELTA: Best for columns with increasing or decreasing values.
+
+What is the purpose of VACUUM in Redshift, and when should it be used?
+---
+The VACUUM command reclaims storage space and re-sorts rows in a table to maintain query performance. It is particularly useful after large DELETE or UPDATE operations.
+
+ What is the ANALYZE command in Redshift, and why is it important?
+---
+The ANALYZE command updates table statistics used by the query optimizer to generate efficient query plans. Regularly running ANALYZE ensures the optimizer has accurate information.
+
