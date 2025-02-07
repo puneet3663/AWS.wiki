@@ -1,3 +1,17 @@
+**sortkey**
+
+In Amazon Redshift, you cannot directly modify the sort key of an existing table. Instead, you need to create a new table with the desired sort key and then copy the data from the old table to the new one
+
+if you want to use the original table name only then do the following
+
+
+ALTER TABLE old_table RENAME TO old_table_backup;
+
+
+ALTER TABLE new_table RENAME TO old_table;
+
+
+---
 **Table Locks:** Redshift uses table-level locks for write operations. If multiple users try to insert at the same time, some queries may be blocked until the lock is released.
 
 **Deadlocks:** If multiple transactions are inserting data and depend on other transactions, deadlocks can occur.
