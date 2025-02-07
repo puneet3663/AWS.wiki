@@ -17,8 +17,9 @@ serialization<br>
 
 Connection Issues & Timeouts: 
 ---
-Poor Workload Management (WLM) configuration, high load<br>
 
+Poor Workload Management (WLM) configuration, high load<br>
+---
 
 Skewed Data Distribution <BR>
 ---
