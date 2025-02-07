@@ -1,7 +1,7 @@
 **important internal tables:-**
 ---
 STV_LOCKS<br>
-stv_recents
+stv_recents<br>
 STV_BLOCKED_REQUESTS;
 
 **sortkey**
