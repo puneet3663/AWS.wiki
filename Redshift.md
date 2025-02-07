@@ -2,7 +2,35 @@
 ---
 STV_LOCKS<br>
 stv_recents<br>
-STV_BLOCKED_REQUESTS;
+STV_BLOCKED_REQUESTS<BR>
+
+<img width="566" alt="image" src="https://github.com/user-attachments/assets/082902d2-877d-4042-9e47-23f872866fda" />
+
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/20c69309-8dae-4c0b-8196-e613e4fbb8c8" />
+
+<img width="568" alt="image" src="https://github.com/user-attachments/assets/bedecac8-e719-4bb3-957a-404144434215" />
+
+<img width="557" alt="image" src="https://github.com/user-attachments/assets/69828a2c-709d-474a-a6e5-334283ce8de8" />
+
+<img width="542" alt="image" src="https://github.com/user-attachments/assets/cefb13f7-a3ca-4c9f-ab8d-65db7c51bb92" />
+
+
+**SQL Queries**
+---
+SELECT * FROM STV_BLOCKED_REQUESTS;<BR>
+SELECT * FROM STV_LOCKS;<BR>
+SELECT userid, query, starttime, endtime, total_exec_time 
+FROM STL_QUERY 
+ORDER BY endtime DESC 
+LIMIT 10;<BR>
+SELECT userid, query, total_exec_time, database
+FROM STL_QUERY
+ORDER BY total_exec_time DESC
+LIMIT 10;<BR>
+SELECT service_class, num_queued_queries, queue_start_time 
+FROM STL_WLM_QUERY_STATE 
+ORDER BY queue_start_time DESC;<BR>
+
 
 **sortkey**
 ---
