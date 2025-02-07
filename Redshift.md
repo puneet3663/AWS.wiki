@@ -4,6 +4,7 @@ STV_LOCKS<br>
 stv_recents<br>
 STV_BLOCKED_REQUESTS<BR>
 STL_LOAD_ERRORS<BR>
+STL_WLM_QUERY_STATE<BR>
 
 <img width="566" alt="image" src="https://github.com/user-attachments/assets/082902d2-877d-4042-9e47-23f872866fda" />
 
@@ -31,7 +32,7 @@ LIMIT 10;<BR>
 SELECT service_class, num_queued_queries, queue_start_time 
 FROM STL_WLM_QUERY_STATE 
 ORDER BY queue_start_time DESC;<BR>
-
+SELECT * FROM STL_WLM_QUERY_STATE ORDER BY queue_start_time DESC;<BR>
 
 **sortkey**
 ---
@@ -133,3 +134,10 @@ Lookup/reference tables.
 🔴 Caution:
 
 Not suitable for very large tables, as it increases storage and maintenance overhead.
+
+<img width="596" alt="image" src="https://github.com/user-attachments/assets/e139e223-d126-4296-b7fc-81d590f2c4e4" />
+
+<img width="527" alt="image" src="https://github.com/user-attachments/assets/52118990-2e11-4516-9efb-0f0b99abf24f" />
+
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/c14ea033-70b5-4552-8aeb-fc9a6be121d8" />
+
