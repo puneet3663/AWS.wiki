@@ -1,3 +1,9 @@
+**important internal tables:-**
+---
+STV_LOCKS
+stv_recents
+STV_BLOCKED_REQUESTS;
+
 **sortkey**
 
 In Amazon Redshift, you cannot directly modify the sort key of an existing table. Instead, you need to create a new table with the desired sort key and then copy the data from the old table to the new one
