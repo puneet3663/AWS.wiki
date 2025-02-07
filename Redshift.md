@@ -141,3 +141,10 @@ Not suitable for very large tables, as it increases storage and maintenance over
 
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/c14ea033-70b5-4552-8aeb-fc9a6be121d8" />
 
+What are sort keys in Redshift, and how do they impact query performance?
+---
+Sort keys determine the order in which data is stored within a table. There are two types:
+
+Compound sort keys: Order data by the first key, then by the second, and so on.
+
+Interleaved sort keys: Spread the sorting evenly across all keys. Proper use of sort keys can reduce query times by improving the efficiency of data scans.
