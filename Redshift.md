@@ -10,6 +10,7 @@ ALTER TABLE old_table RENAME TO old_table_backup;
 
 ALTER TABLE new_table RENAME TO old_table;
 
+**Serialization Error**
 ---
 A serialization error in Amazon Redshift typically occurs due to transaction conflicts, where multiple transactions try to update the same data simultaneously. This is common in high-concurrency workloads.
 
