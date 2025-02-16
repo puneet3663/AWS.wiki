@@ -15,8 +15,9 @@
 
 Finally it looks like this
 ---
-<img width="801" alt="image" src="https://github.com/user-attachments/assets/a8c64324-b2da-41c0-b45a-af5b3f99626b" />
+<img wid1th="801" alt="image" src="https://github.com/user-attachments/assets/a8c64324-b2da-41c0-b45a-af5b3f99626b" />
 
+<img width="812" alt="image" src="https://github.com/user-attachments/assets/ea331b92-a0a9-481a-9057-08aab9becdcb" />
 
 
 <u>Open Search is getting answers back from massive petabyte data
