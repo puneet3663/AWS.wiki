@@ -19,6 +19,10 @@ Finally it looks like this
 
 <img width="812" alt="image" src="https://github.com/user-attachments/assets/ea331b92-a0a9-481a-9057-08aab9becdcb" />
 
+Get the json data from website
+---
+<img width="718" alt="image" src="https://github.com/user-attachments/assets/ae47915b-77e2-460c-8ce9-7dc9a99080db" />
+
 
 <u>Open Search is getting answers back from massive petabyte data
 
