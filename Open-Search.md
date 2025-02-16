@@ -3,6 +3,20 @@
 
 <img width="547" alt="image" src="https://github.com/user-attachments/assets/0b71f39d-25f4-446c-b9d0-6aa11c1a4acd" />
 
+<img width="526" alt="image" src="https://github.com/user-attachments/assets/63238973-6e33-4d7a-8577-4909b1a6366d" />
+
+<img width="525" alt="image" src="https://github.com/user-attachments/assets/11edc93d-7bdb-4df3-958c-adc40d84502f" />
+
+<img width="565" alt="image" src="https://github.com/user-attachments/assets/96ea13f5-2d9b-413f-8fc2-a806d0d1e89d" />
+
+<img width="529" alt="image" src="https://github.com/user-attachments/assets/e57277dd-d8bd-47e3-8d71-fa0c42e05929" />
+
+<img width="529" alt="image" src="https://github.com/user-attachments/assets/bd59a2e4-25cf-4fc2-8d3d-0d4fc81ef643" />
+
+Finally it looks like this
+---
+<img width="801" alt="image" src="https://github.com/user-attachments/assets/a8c64324-b2da-41c0-b45a-af5b3f99626b" />
+
 
 
 <u>Open Search is getting answers back from massive petabyte data
