@@ -1,3 +1,18 @@
+Please note that _**Index is kind of a database**_ in opensearch
+
+Example of Index:-
+---
+<img width="338" alt="image" src="https://github.com/user-attachments/assets/e1268ed7-bbc1-4bbf-b56c-828c6f8385de" />
+
+2nd thing is document:-
+---
+<img width="352" alt="image" src="https://github.com/user-attachments/assets/27bbe642-4ac0-48b6-b3a3-3ddc8bedc481" />
+
+3rd thing is search:-
+---
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/9caa751c-b354-46ca-9f86-3a64d4920888" />
+
+
 
 <img width="824" alt="image" src="https://github.com/user-attachments/assets/8a94294e-cb6f-4c64-8eac-b8eb53cccd9f" />
 
