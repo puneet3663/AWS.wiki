@@ -65,6 +65,19 @@ OpenSearch Dashboard
 
 <img width="737" alt="image" src="https://github.com/user-attachments/assets/35db3d95-0647-4fb0-92a9-833a87957ead" />
 
+Domain is : Management of OpenSearch cluster. it has instance type, storage type, master nodes, s3 snapshot, 
+
+Performance:-
+---
+reduce shard count to mitigate memory issues., check JVM errors, 
+
+<img width="566" alt="image" src="https://github.com/user-attachments/assets/1ebac2c2-32ba-4dea-aa4d-59a5a8db710f" />
+
+
+
+
+
+
 
 
 
