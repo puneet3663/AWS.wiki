@@ -74,6 +74,32 @@ reduce shard count to mitigate memory issues., check JVM errors,
 <img width="566" alt="image" src="https://github.com/user-attachments/assets/1ebac2c2-32ba-4dea-aa4d-59a5a8db710f" />
 
 
+Demo
+---
+<img width="712" alt="image" src="https://github.com/user-attachments/assets/edf47d1a-af00-48b7-b356-17985fc941ec" />
+
+<img width="926" alt="image" src="https://github.com/user-attachments/assets/d25db5f2-12a8-4450-99a7-d45a1317f23e" />
+
+below will come automatically
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/7ecc10f4-fda2-4835-b587-596ba1e247ba" />
+
+create new sheet as shown below
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/49da94f1-65b0-4be4-b72c-9dc06a53dde8" />
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/c1d2c927-4c41-4b43-b9a1-3653ffb93e33" />
+
+<img width="941" alt="image" src="https://github.com/user-attachments/assets/af3084dd-2e6b-4cee-b9dd-6a5aaf01d166" />
+
+Discover Data - filter the data here:-
+---
+<img width="371" alt="image" src="https://github.com/user-attachments/assets/b4798d3c-fad1-4172-9c71-e315cc5f866a" />
+
+<img width="941" alt="image" src="https://github.com/user-attachments/assets/ad9547d7-af45-4504-b268-b7ed6312a558" />
+
+
+<img width="838" alt="image" src="https://github.com/user-attachments/assets/6eebb290-fbd8-462b-bd88-439e34731c93" />
+
+
 
 
 
