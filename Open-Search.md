@@ -23,6 +23,18 @@ Get the json data from website
 ---
 <img width="718" alt="image" src="https://github.com/user-attachments/assets/ae47915b-77e2-460c-8ce9-7dc9a99080db" />
 
+Put the JSON file to opensearch
+---
+<img width="728" alt="image" src="https://github.com/user-attachments/assets/18330a99-ad1b-4dfb-a07c-840a46c1efb5" />
+
+Search something syntax
+---
+<img width="725" alt="image" src="https://github.com/user-attachments/assets/67f00bc0-6e37-4b0e-8932-65dc1fc4da98" />
+
+
+OpenSearch Dashboard
+---
+
 
 <u>Open Search is getting answers back from massive petabyte data
 
