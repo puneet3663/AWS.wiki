@@ -8,3 +8,9 @@ Lake formation is built on top of Glue
 
 <img width="751" alt="image" src="https://github.com/user-attachments/assets/e2dee8a4-bdf4-4019-b2cd-5aa5ecf584c2" />
 
+https://www.youtube.com/watch?v=16ya8x83jiw
+
+<img width="541" alt="image" src="https://github.com/user-attachments/assets/634c2d5b-5d57-4181-a98b-786775e9e23b" />
+
+<img width="805" alt="image" src="https://github.com/user-attachments/assets/bba69811-6b28-4dd1-b787-f24aad2a9704" />
+
