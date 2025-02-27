@@ -1,3 +1,19 @@
+
+<img width="477" alt="image" src="https://github.com/user-attachments/assets/4fc7b273-9136-4c63-9185-b32db522de6c" />
+
+<img width="214" alt="image" src="https://github.com/user-attachments/assets/b6c7aae0-f970-44cd-b9bf-9984f8fcdfa1" />
+
+<img width="541" alt="image" src="https://github.com/user-attachments/assets/22bf23ff-c1e7-4872-89dc-308e1b219e56" />
+
+<img width="517" alt="image" src="https://github.com/user-attachments/assets/b7ac5869-b2b2-42c2-996c-8e26636f0c18" />
+
+<img width="455" alt="image" src="https://github.com/user-attachments/assets/effb11b7-e54f-4c87-9903-5cb21de70d0f" />
+
+<img width="506" alt="image" src="https://github.com/user-attachments/assets/7fdef201-c6e3-4bc0-9ecd-7edeef0029b6" />
+
+<img width="367" alt="image" src="https://github.com/user-attachments/assets/8d66e321-5ded-4b79-9fb3-425e1347aedc" />
+
+
 **important internal tables:-**
 ---
 STV_LOCKS<br>
