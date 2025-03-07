@@ -1,3 +1,8 @@
+Appflow works well with SAAS like:-
+
+<img width="530" alt="image" src="https://github.com/user-attachments/assets/ef13ffdf-4370-4d8e-a48d-48c5ad5cc6bb" />
+
+
 with this option, it will do incremental load 
 
 <img width="613" alt="image" src="https://github.com/user-attachments/assets/9b07b2a0-b101-405e-931a-e4bd1fbe4539" />
