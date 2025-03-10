@@ -191,3 +191,10 @@ The VACUUM command reclaims storage space and re-sorts rows in a table to mainta
 ---
 The ANALYZE command updates table statistics used by the query optimizer to generate efficient query plans. Regularly running ANALYZE ensures the optimizer has accurate information.
 
+partition example
+---
+<img width="578" alt="image" src="https://github.com/user-attachments/assets/5c257f7e-c033-4406-a814-fb003b54ea8d" />
+
+<img width="515" alt="image" src="https://github.com/user-attachments/assets/5d79658e-18da-412d-8038-afa3acaab852" />
+
+
